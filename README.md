@@ -1,5 +1,12 @@
 # Entrega: SQL — Diseña la base de datos de un gimnasio
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Licencia-Sin%20especificar-666666?style=flat-square" alt="Licencia sin especificar" />
+  <img src="https://img.shields.io/badge/SQL-Ejercicio-4169E1?style=flat-square" alt="SQL · Ejercicio" />
+</p>
+
+Práctica de diseño relacional para un gimnasio. El enunciado recoge el modelo y las consultas de la entrega.
+
 ## Objetivo
 
 Hasta ahora has creado tablas, insertado datos y hecho consultas. En esta entrega vas a hacer lo que se hace **antes** de escribir SQL: **pensar cómo se guardan los datos**.
